@@ -1,5 +1,5 @@
 
-Test URLs.
+Test URLs. Make sure to specify application/json format in request.
 
 Example of 0.11 result here.
 
